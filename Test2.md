@@ -1,23 +1,23 @@
-### Homeworld Remastered Karos Graveyard : addSphere
+#### HWRM Karos Graveyard : addSphere
 - **addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**
 
-### Description
+#### Description
 - Adds a sphere to a ".level" file.
 
-### Example
+#### Example
 ```lua
 addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
 ```
 
-### Arguments
+#### Arguments
 - **\<sSphereName\>**: the name of the sphere.  
 - **\<tPosition\>**: a table containing the X, Z, and Y coordinates.  
 - **\<fRadius\>**: the radius of the sphere.
 
-### Scope
+#### Scope
 - [Level](ScopeLevel)
 
-### Related Pages:
+#### Related Pages:
 - [Function Reference](FunctionReference)
 
 # Comments
