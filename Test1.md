@@ -1,5 +1,3 @@
-[History](_history)
-
 ### Homeworld Remastered Karos Graveyard : addSphere
 - **addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**
 
