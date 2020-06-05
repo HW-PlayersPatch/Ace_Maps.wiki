@@ -1,6 +1,7 @@
 **Homeworld Remastered Karos Graveyard**
 
-**addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**
+## addSphere
+- **addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**
 
 ### Description
 - Adds a sphere to a ".level" file.
