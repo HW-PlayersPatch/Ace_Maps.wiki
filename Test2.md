@@ -20,8 +20,8 @@ addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
 #### Related Pages
 - [Function Reference](FunctionReference)
 
-# Comments
+## Comments
 
-# Page Status
+## Page Status
 Updated Formatting? Initial  
 Updated for HWRM? Initial  
