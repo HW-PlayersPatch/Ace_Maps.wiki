@@ -1,20 +1,40 @@
-Bullets:
-* test  
-    * test  
-        * test
+**Homeworld Remastered Karos Graveyard**
 
-**Lua Markup Example**
+**addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**  
+  
+### Description
+#### Description
+##### Description
+###### Description
+####### Description
+Adds a sphere to a ".level" file.
+
+  
+#### Example
+
 ```lua
 addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
-addAbility(NewShipType, "MoveCommand", 1, 0)
-addAbility(NewShipType, "CanDock", 1, 0)
 ```
 
-line 1
+  
+#### Arguments
 
-line 2
+**\<sSphereName\>**: the name of the sphere.  
+**\<tPosition\>**: a table containing the X, Z, and Y coordinates.  
+**\<fRadius\>**: the radius of the sphere.
 
-line 3
+  
+#### Scope
 
-line4
-line5
+- [Level](ScopeLevel)
+
+  
+**Related Pages:**  
+
+- [Function Reference](FunctionReference)
+
+# Comments
+
+# Page Status
+Updated Formatting? Initial  
+Updated for HWRM? Initial  
