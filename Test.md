@@ -3,7 +3,7 @@
 **addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**  
 ### Description
 #### Description
-##### Description
+**Description**  
 Description   
 
 Adds a sphere to a ".level" file.
