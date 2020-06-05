@@ -17,7 +17,7 @@ addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
 #### Scope
 - [Level](ScopeLevel)
 
-#### Related Pages:
+#### Related Pages
 - [Function Reference](FunctionReference)
 
 # Comments
