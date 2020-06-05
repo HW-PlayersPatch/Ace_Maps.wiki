@@ -1,4 +1,4 @@
-#### Homeworld Remastered Karos Graveyard : addSphere
+#### Homeworld Remastered Karos Graveyard
 - **addSphere(\<sSphereName\>, \<tPosition\>, \<fRadius\>)**
 
 #### Description
