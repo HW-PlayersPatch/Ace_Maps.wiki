@@ -42,7 +42,7 @@ _ underscore
 \. dot  
 \! exclamation mark  
 
-# MidText
+# MidSentence
 the \ backslash  
 the ` backtick  
 the * asterisk  
@@ -55,3 +55,17 @@ the + plus sign
 the - minus sign (hyphen)  
 the . dot  
 the ! exclamation mark  
+
+# MidText
+the\backslash  
+the`backtick  
+the*asterisk  
+the_underscore  
+the{}curly braces  
+the[]square brackets  
+the()parentheses  
+the#hash mark  
+the+plus sign  
+the-minus sign (hyphen)  
+the.dot  
+the!exclamation mark  
