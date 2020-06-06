@@ -25,3 +25,17 @@ _ underscore
 \- minus sign (hyphen)  
 \. dot  
 \! exclamation mark  
+
+# MidText
+the \ backslash  
+the ` backtick  
+the * asterisk  
+the _ underscore  
+the {} curly braces  
+the [] square brackets  
+the () parentheses  
+the # hash mark  
+the + plus sign  
+the - minus sign (hyphen)  
+the . dot  
+the ! exclamation mark  
