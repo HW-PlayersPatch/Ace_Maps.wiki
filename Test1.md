@@ -1,3 +1,8 @@
+# Testing
+
+"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe"
+
+
 # Plain
 \ backslash  
 ` backtick  
