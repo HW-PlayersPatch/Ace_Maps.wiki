@@ -7,5 +7,5 @@
 
 # Test
 
-<language>  
+\<language\>  
 \<modification.big\> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
