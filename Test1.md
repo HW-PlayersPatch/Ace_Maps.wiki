@@ -69,3 +69,15 @@ the+plus sign
 the-minus sign (hyphen)  
 the.dot  
 the!exclamation mark  
+
+# double
+
+# MidSentence
+the ` backtick the ` backtick  
+the * asterisk the * asterisk  
+the _ underscore the _ underscore  
+
+# MidText
+the`backtickthe`backtick  
+the*asteriskthe*asterisk  
+the_underscorethe_underscore  
