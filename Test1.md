@@ -1,11 +1,27 @@
-- \-overrideBigFile Enables the data folder on the disk to be loaded over any data in the .big files.
-- \-locale \<language\> Loads the specified \<language\>.big instead of English.big (or whatever language version you have.)
-- \-mod \<modification.big\> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
+# Plain
+\ backslash
+` backtick
+* asterisk
+_ underscore
+{} curly braces
+[] square brackets
+() parentheses
+# hash mark
++ plus sign
+- minus sign (hyphen)
+. dot
+! exclamation mark
 
-
-- -overrideBigFile Enables the data folder on the disk to be loaded over any data in the .big files.
-
-# Test
-
-\<language\>  
-<modification.big> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
+# Backslash
+\\ backslash
+\` backtick
+\* asterisk
+\_ underscore
+\{} curly braces
+\[] square brackets
+\() parentheses
+\# hash mark
+\+ plus sign
+\- minus sign (hyphen)
+\. dot
+\! exclamation mark
