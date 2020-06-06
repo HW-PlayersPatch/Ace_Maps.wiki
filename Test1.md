@@ -8,4 +8,4 @@
 # Test
 
 <language>  
-<modification.big> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
+\<modification.big\> Loads \<modification.big\> after the other .big files are loaded, this **implies** -overrideBigFile.
