@@ -7,13 +7,10 @@ t_t_t _T_t t_t_ t
 
 # Testing
 
-"c:\\program files\\sierra\\homeworld2\\bin\\release\\homeworld2.exe"
+d:\\progra\~1\\sierra\\homewo\~1\\[Proj1](Proj1).bat:  
 
-"c:\program files\sierra\homeworld2\bin\release\homeworld2.exe"
+d:\\progra\~1\\sierra\\homewo\~1\[Proj1](Proj1).bat:  
 
--- [NickersonM](NickersonM) (2003-10-05 04:19:04)
-
-\-- [NickersonM](NickersonM) (2003-10-05 04:19:04)
 
 
 # Plain
