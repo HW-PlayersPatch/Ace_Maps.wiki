@@ -1,4 +1,4 @@
-### Site
+### Karos Graveyard
 - **[Home](Home)**
 - **[Search](https://github.com/HWRM/KarosGraveyard/search?q=&type=Wikis)**
 
