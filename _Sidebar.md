@@ -1,8 +1,8 @@
-#### Site
+### Site
 - **[Home](Home)**
 - **[Search](https://github.com/HWRM/KarosGraveyard/search?q=&type=Wikis)**
 
-#### Reference
+### Reference
 - **[Wiki](Wiki-Reference)**
 - **[Tutorials](Tutorial-Reference)**
 - **[Documentation](Documentation-Reference)**
@@ -12,7 +12,7 @@
 - **[Ideas](Ideas)**
 - **[External Links](External-Links)**
 
-#### Scripting
+### Scripting
 - **[Dumps](Dump-Reference)**
 - **[Functions](Function-Reference)**
 - **[User Functions](UserFunction-Reference)**
