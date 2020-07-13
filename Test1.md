@@ -4,4 +4,4 @@ Karos Graveyard is the largest modding wiki for Homeworld Remastered. It include
 
 Over a thousand pages have been created, and everyone is encouraged to contribute ([About](https://github.com/HWRM/KarosGraveyard/wiki/Wiki;-About), [Contributor Help](Wiki;-Contributor-Help)).
 
-![HWRM](https://user-images.githubusercontent.com/18016573/87274680-56ebcd80-c4aa-11ea-879d-5f0bf0bde92e.png)
+![HWRM](https://user-images.githubusercontent.com/18016573/87274880-daa5ba00-c4aa-11ea-98f2-7c8405fb243b.png)
