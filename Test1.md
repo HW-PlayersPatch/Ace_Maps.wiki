@@ -6,19 +6,3 @@ Over a thousand pages have been created, and everyone is encouraged to contribut
 
 ### News
 - 2020-05-30: Fully reconstructed the original Karos Graveyard wiki on GitHub. Huge thanks to all the original contributors! --Cloaked
-
-### Reference
-- [Wiki](Wiki-Reference)
-- [Tutorials](Tutorial-Reference)
-- [Documentation](Documentation-Reference)
-- [Dictionary](Dictionary-Reference)
-- [Resources](Resource-Reference)
-- [Tools](Tool-Reference)
-- [Links](Links)
-
-### Scripting
-- [Functions](Function-Reference)
-- [User Functions](UserFunction-Reference)
-- [Scopes](Scope-Reference)
-- [Variables](Variable-Reference)
-- [Dumps](Dump-Reference)
